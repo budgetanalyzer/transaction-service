@@ -5,7 +5,7 @@ spotless = "8.10.4"
 checkstyle = "14.3.0"
 googleJavaFormat = "1.32.0"
 serviceCommon = "0.1.1-SNAPSHOT"
-jacoco = "0.8.15"
+jacoco = "0.8.16"
 pdfbox = "3.0.8"
 
 [plugins]
